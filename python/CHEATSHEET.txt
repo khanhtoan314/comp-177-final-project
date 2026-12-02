@@ -1,0 +1,37 @@
+PYTHON CHEAT SHEET (grows as we go; each entry = idea + tiny example)
+
+defaultdict(list)       collections.defaultdict
+    A dict that creates a missing key's value automatically.
+    The argument is a CALLABLE (no parentheses): list -> [] on first use.
+    d = defaultdict(list); d["a"].append(1)   # no "if key not in d" needed
+
+callable vs value
+    list   = the type itself, can be passed around and called later
+    list() = a call that makes one empty list right now
+    defaultdict(0) is an error (0 is a value, not callable); defaultdict(list) is right.
+
+tuples          (neighbor, edge)
+    A fixed pair/group. Unpack it: for n, e in pairs:  / use _ to ignore one part.
+
+.append(x)      list method, adds x to the end. Needs a list to exist first.
+
+.items()        dict method, gives (key, value) pairs: for k, v in d.items():
+sorted(d.items())   same, ordered by key (handy for readable printing)
+
+variables vs literals (in a loop)
+    Use the names you already unpacked (u, v), not typed-in values like "0" or 1.
+    A literal fixes ONE case; a variable changes with every pass of the loop.
+
+string vs int keys
+    "0" and 0 are DIFFERENT dict keys. graph.json ids are ints, so use ints.
+    No error is raised: you just get two keys, and the table is quietly wrong.
+
+float("inf")    "infinity": bigger than any real number.
+    Use it for "no route found yet" costs: any real cost compares smaller.
+
+None            "no value / nothing here". Use it for "no predecessor yet".
+    Test with:  if x is None:
+
+empty vs zero
+    [] = "nothing here yet".  [0] = "contains the number 0". Not the same.
+    0 belongs as a COST (Dijkstra: best[start] = 0), not as a placeholder list.
