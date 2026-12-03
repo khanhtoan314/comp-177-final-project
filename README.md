@@ -2,7 +2,7 @@
 
 Topic 4: Dynamic routing mechanism design in a faulty network.
 
-Team: `<NAME 1>`, `<NAME 2>`
+Team: `Khanh Toan Nguyen`, `Truc Nhat Minh Bui`
 
 ## Overview
 
