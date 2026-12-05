@@ -137,7 +137,12 @@ All results are in `results/`.
 
 ## References
 
-- J. F. Kurose and K. W. Ross, *Computer Networking: A Top-Down Approach*,
-  Chapter 5 (link-state routing and Dijkstra's algorithm).
-- J. Moy, "OSPF Version 2", RFC 2328.
-- NetworkX documentation: https://networkx.org/
+- Dijkstra, E. W. (1959). A note on two problems in connexion with graphs. *Numerische Mathematik*, *1*(1), 269–271.
+    https://doi.org/10.1007/BF01386390
+- Floyd, R. W. (1962). Algorithm 97: Shortest path. *Communications of the ACM*, *5*(6), 345.
+    https://doi.org/10.1145/367766.368168
+- Kurose, J. F., & Ross, K. W. (2021). *Computer networking: A top-down approach* (8th ed.). Pearson.
+- Moy, J. (1998). *OSPF version 2* (RFC 2328). Internet Engineering Task Force.
+    https://doi.org/10.17487/RFC2328
+- Python Software Foundation. (n.d.). *unittest — Unit testing framework*. Python 3 Documentation.
+    https://docs.python.org/3/library/unittest.html
